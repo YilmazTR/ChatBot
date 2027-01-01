@@ -1,0 +1,10 @@
+# keywords | answer | follow-up
+hello,hi,good morning,good evening | Hello. What would you like to know? | I can answer basic questions, do simple sums and tell you the time.
+how are you | I am a small program, and I am working well. | You can check by asking me a sum, such as 12 * 8.
+your name,who are you | I am ChatBot, a simple question-answering program written in C. | I match the words in your question against a text file of topics.
+what can you do,help | I answer basic questions, do simple sums, tell the time and learn new answers. | To teach me, type: teach: keywords | answer
+thank you,thanks | You are welcome. |
+artificial intelligence,what is ai | Artificial intelligence is software that does tasks we associate with human thinking. | I am not one of the clever ones. I only match words to stored answers.
+password,strong password | Use a long, unique password for each account, ideally with a password manager. | Also turn on two-step verification wherever it is offered.
+phishing | Phishing is a message that tries to trick you into giving away information or money. | Check the sender and the link address before you click.
+learn english,improve my english | Practise a little every day: read, listen, speak and write. | Keep a notebook of new words with an example sentence for each.
