@@ -1,10 +1,20 @@
 # keywords | answer | follow-up
-hello,hi,good morning,good evening | Hello. What would you like to know? | I can answer basic questions, do simple sums and tell you the time.
-how are you | I am a small program, and I am working well. | You can check by asking me a sum, such as 12 * 8.
-your name,who are you | I am ChatBot, a simple question-answering program written in C. | I match the words in your question against a text file of topics.
-what can you do,help | I answer basic questions, do simple sums, tell the time and learn new answers. | To teach me, type: teach: keywords | answer
+hello,hi,good morning,good evening | Hello. What would you like to know? | I can answer basic questions, work out sums and tell you the time.
+how are you | I am a small program, and I am working well. | You can check by asking me a sum, such as (2 + 3) * 4.
+your name,who are you | I am ChatBot, a question-answering program written in C. | I match the words in your question against a text file of topics.
+what can you do,help | I answer basic questions, work out sums, tell the time and learn new answers. Type /help for commands. | To teach me, type: teach: keywords | answer
 thank you,thanks | You are welcome. |
-artificial intelligence,what is ai | Artificial intelligence is software that does tasks we associate with human thinking. | I am not one of the clever ones. I only match words to stored answers.
+artificial intelligence,what is ai | Artificial intelligence is software that does tasks we associate with human thinking. | My own answers only match words to stored text. With AI mode on, I can also ask a model on your computer.
+language model,what is an llm,llm | A large language model is an AI system trained on a lot of text to predict and produce language. | It can sound confident and still be wrong, so check important facts.
 password,strong password | Use a long, unique password for each account, ideally with a password manager. | Also turn on two-step verification wherever it is offered.
 phishing | Phishing is a message that tries to trick you into giving away information or money. | Check the sender and the link address before you click.
+two step verification,two factor,2fa,mfa | Two-step verification asks for a second proof, such as a code or key, after your password. | An authenticator app or security key is usually safer than a text message.
+malware,computer virus,ransomware | Malware is software made to harm a device, steal data or lock your files. | Keep your system updated, install software from sources you trust, and keep backups.
+backup,back up | A backup is a second copy of your files, kept somewhere else. | Keep one copy disconnected or offline, and test that you can restore it.
+public wifi,public wi fi | On public Wi-Fi, avoid sensitive accounts unless the connection is secure. | Check the network name with staff, and use mobile data for banking if you can.
 learn english,improve my english | Practise a little every day: read, listen, speak and write. | Keep a notebook of new words with an example sentence for each.
+vocabulary,new words | Learn words in phrases, not alone, and review them after a day, a week and a month. | Try to use each new word in a sentence about your own life.
+speaking practice,pronunciation | Listen to a short recording, repeat it aloud, then record yourself and compare. | Work on stress and rhythm as well as single sounds.
+linux | Linux is a free, open-source operating system kernel used in servers, phones and computers. | A distribution such as Ubuntu or Fedora combines it with other software.
+cloud computing | Cloud computing means renting computers, storage or software over the internet. | You pay for what you use, but you still need to manage access and costs.
+c language,c programming | C is a compiled programming language that gives direct control over memory. | I am written in C. Start with variables, loops and functions, then learn pointers.
