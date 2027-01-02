@@ -1,0 +1,5 @@
+chatbot
+test_chatbot
+*.dSYM/
+*.tmp
+learned*.txt

@@ -1,0 +1,20 @@
+# anahtar kelimeler | cevap | devamı
+merhaba,selam,günaydın,iyi akşamlar | Merhaba. Ne öğrenmek istersiniz? | Temel soruları yanıtlayabilir, hesap yapabilir ve saati söyleyebilirim.
+nasılsın,nasılsınız | Küçük bir programım ve iyi çalışıyorum. | Bana bir işlem sorarak deneyebilirsiniz, örneğin (2 + 3) * 4.
+adın ne,adınız ne,sen kimsin,siz kimsiniz | Ben ChatBot'um, C diliyle yazılmış bir soru-cevap programıyım. | Sorunuzdaki kelimeleri bir metin dosyasındaki konularla eşleştiririm.
+neler yapabilirsin,ne yapabilirsin,yardım | Temel soruları yanıtlar, hesap yapar, saati söyler ve yeni cevaplar öğrenirim. Komutlar için /yardım yazın. | Bana öğretmek için şöyle yazın: öğret: anahtar kelimeler | cevap
+teşekkürler,teşekkür ederim,sağ ol | Rica ederim. |
+yapay zeka,yapay zekâ | Yapay zekâ, insan düşünmesiyle ilişkilendirdiğimiz işleri yapan yazılımlardır. | Kendi cevaplarım yalnızca kelime eşleştirmeye dayanır. YZ modu açıksa bilgisayarınızdaki bir modele de sorabilirim.
+dil modeli,llm | Büyük dil modeli, dili tahmin etmek ve üretmek için çok sayıda metinle eğitilmiş bir yapay zekâ sistemidir. | Kendinden emin görünüp yine de yanılabilir, bu yüzden önemli bilgileri kontrol edin.
+şifre,parola | Her hesap için uzun ve farklı bir şifre kullanın, mümkünse bir şifre yöneticisiyle. | Ayrıca sunulan her yerde iki adımlı doğrulamayı açın.
+oltalama,kimlik avı,phishing | Oltalama, sizi kandırıp bilgi veya para almaya çalışan mesajlardır. | Tıklamadan önce göndereni ve bağlantı adresini kontrol edin.
+iki adımlı doğrulama,iki faktörlü,2fa | İki adımlı doğrulama, şifreden sonra kod veya anahtar gibi ikinci bir kanıt ister. | Doğrulama uygulaması veya güvenlik anahtarı genellikle SMS'ten daha güvenlidir.
+kötü amaçlı yazılım,bilgisayar virüsü,fidye yazılımı | Kötü amaçlı yazılım, cihaza zarar vermek, veri çalmak veya dosyaları kilitlemek için yapılır. | Sisteminizi güncel tutun, güvendiğiniz kaynaklardan yazılım kurun ve yedek alın.
+yedek,yedekleme | Yedek, dosyalarınızın başka bir yerde tutulan ikinci kopyasıdır. | Bir kopyayı çevrimdışı tutun ve geri yükleyebildiğinizi deneyin.
+halka açık wifi,ortak wifi | Halka açık Wi-Fi ağlarında bağlantı güvenli değilse önemli hesaplarınıza girmeyin. | Ağın adını görevlilere sorun, bankacılık için mümkünse mobil veri kullanın.
+ingilizce öğren,ingilizcemi geliştir | Her gün biraz çalışın: okuyun, dinleyin, konuşun ve yazın. | Yeni kelimeleri birer örnek cümleyle bir deftere yazın.
+kelime öğren,yeni kelime | Kelimeleri tek başına değil, kalıp içinde öğrenin; bir gün, bir hafta ve bir ay sonra tekrar edin. | Her yeni kelimeyi kendi hayatınızla ilgili bir cümlede kullanın.
+telaffuz,konuşma pratiği | Kısa bir kayıt dinleyin, sesli tekrar edin, sonra kendinizi kaydedip karşılaştırın. | Tek tek sesler kadar vurgu ve ritim üzerinde de çalışın.
+linux | Linux; sunucularda, telefonlarda ve bilgisayarlarda kullanılan ücretsiz ve açık kaynaklı bir işletim sistemi çekirdeğidir. | Ubuntu veya Fedora gibi dağıtımlar onu başka yazılımlarla birleştirir.
+bulut bilişim | Bulut bilişim; bilgisayar, depolama veya yazılımı internet üzerinden kiralamaktır. | Kullandığınız kadar ödersiniz, ama erişimi ve maliyeti yine siz yönetirsiniz.
+c dili,c programlama | C, bellek üzerinde doğrudan denetim sağlayan derlenen bir programlama dilidir. | Ben C ile yazıldım. Değişkenler, döngüler ve fonksiyonlarla başlayın, sonra işaretçileri öğrenin.
